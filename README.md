@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.gif" alt="Leon Aguillar" width="760" />
+<img src="assets/header.svg" alt="Leon Aguillar" />
 
 <h3>Análise e Desenvolvimento de Sistemas · USCS</h3>
 <p>São Caetano do Sul, SP</p>
