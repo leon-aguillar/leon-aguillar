@@ -26,6 +26,7 @@ No front-end estou me aprofundando em **Angular e TypeScript** para criar interf
 
 <img height="30" src="assets/python.svg" alt="Python" />
 <img height="30" src="assets/fastapi.svg" alt="FastAPI" />
+<img height="30" src="assets/java.svg" alt="Java" />
 
 #### Front-end
 
